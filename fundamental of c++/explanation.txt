@@ -1,0 +1,9 @@
+Class & Object: Classes define a blueprint, objects are real entities created from classes.
+
+Constructor: Special method that initializes objects automatically.
+
+Inheritance: One class can acquire properties/methods of another.
+
+Polymorphism: Same function name behaves differently (compile-time & runtime).
+
+Templates: Write generic code that works with different data types.

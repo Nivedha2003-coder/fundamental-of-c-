@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+class Car {
+public:
+    string brand;
+    int year;
+
+    // Constructor
+    Car(string b, int y) {
+        brand = b;
+        year = y;
+    }
+
+    void display() {
+        cout << "Brand: " << brand << ", Year: " << year << endl;
+    }
+};
+
+int main() {
+    Car car1("Toyota", 2020);  // Constructor call
+    Car car2("BMW", 2022);
+
+    car1.display();
+    car2.display();
+
+    return 0;
+}
